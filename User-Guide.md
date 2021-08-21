@@ -12,9 +12,13 @@ Table of Contents:
 
 ## Helpful Modules
 
-## Integrating with Midi-QoL
+## Adding and Removing Status Effects
 
 ## Creating Custom Effects
+
+## Using Macros
+
+## Integrating with Midi-QoL
 
 ## Module Configuration
 
