@@ -1,3 +1,21 @@
+Table of Contents:
+
+- [Module Configuration](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Module-Configuration)
+  - [Chat Message Permission](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Chat-Message-Permission)
+  - [Controls Permission](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Controls-Permission)
+  - [Integrate with ATL](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Integrate-with-ATL)
+  - [Integrate with Token Magic](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Integrate-with-Token-Magic)
+  - [Modify Status Effects](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Modify-Status-Effects)
+  - [Prioritize Targets](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Prioritize-Targets)
+
+## Dependency Modules
+
+## Helpful Modules
+
+## Integrating with Midi-QoL
+
+## Creating Custom Effects
+
 ## Module Configuration
 
 ![Settings](https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/settings.png)
