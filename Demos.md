@@ -1,5 +1,3 @@
-# Demos
-
 These gifs show the various features in the module.
 
 ## Demo Showcasing Toggling Effects and Adding Favorites
