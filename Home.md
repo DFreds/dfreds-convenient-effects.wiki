@@ -1,3 +1,3 @@
-Welcome to the dfreds-convenient-effects wiki!
+### [User Guide](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide)
 
-Check out the [demos](https://github.com/DFreds/dfreds-convenient-effects/wiki/Demos) for an idea of what this module can do.
+### [Demos](https://github.com/DFreds/dfreds-convenient-effects/wiki/Demos)
