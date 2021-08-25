@@ -12,7 +12,17 @@ Table of Contents:
 
 ## Helpful Modules
 
+## Basic Usage
+
 ## Adding and Removing Status Effects
+
+This module allows any of the defined effects (custom or included) to be added as status effects on the token. To do so, first enable the [Modify Status Effects](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Modify-Status-Effects) so that the setting is set to either Replace or Add.
+
+Once enabled, simply right click on any effect in the Convenient Effects application and select Toggle Status Effect to add or remove the effect from the list. This will apply or remove an icon next to the effect to indicate the state of the status effect. Once you are finished, everyone connected to the game should reload the Foundry application to see the changes.
+
+Note: Convenient Effects ships with all the standard [conditions](https://roll20.net/compendium/dnd5e/Conditions#content) automatically set to be status effects. Any or all of these can be removed or disabled. If you ever want to set the status effects back to the defaults, click the "Reset Status Effects to Defaults" button located at the top of the app. 
+
+**Conflict**: You should not use this and Combat Utility Belt's "Enhanced Conditions" at the same time, as multiple modules replacing/adding to the available status effects can cause conflicts.
 
 ## Creating Custom Effects
 
