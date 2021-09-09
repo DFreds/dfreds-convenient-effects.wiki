@@ -1,14 +1,24 @@
-Table of Contents:
-
-- [Module Configuration](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Module-Configuration)
-  - [Chat Message Permission](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Chat-Message-Permission)
-  - [Controls Permission](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Controls-Permission)
-  - [Integrate with ATL](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Integrate-with-ATL)
-  - [Integrate with Token Magic](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Integrate-with-Token-Magic)
-  - [Modify Status Effects](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Modify-Status-Effects)
-  - [Prioritize Targets](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Prioritize-Targets)
-
 ## Dependency Modules
+
+### SocketLib
+
+SocketLib allows convenient effects to be executed as if they were applied by a GM, even if a player is the one that triggers them.
+
+#### Why have this dependency?
+
+If you allow your players to view the convenient effects app via the settings and they set their personal settings to Prioritize Targets, they can now actually apply effects to any linked or PC actors they're targeting.
+
+This also fixes the integration with Midi QoL (see section) so that any matching effects can be applied to linked tokens such as named NPCs or other player characters when they target them and cast spells/use features.
+
+SocketLib only affects the above use cases. If you were using and enjoying Convenient Effects without letting (pesky) players use it and without the Midi integration, nothing else changes for you.
+
+### LibWrapper
+
+LibWrapper allows for wrapping core Foundry functions.
+
+#### Why have this dependency?
+
+LibWrapper provides an easy way to wrap Foundry methods while minimizing the chances of two modules conflicting with each other. While this is not _technically_ a hard dependency, you will get a popup explaining that a fallback is being used (included with this module). You should enable libWrapper to remove this popup.
 
 ## Helpful Modules
 
