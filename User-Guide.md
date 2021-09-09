@@ -2,7 +2,7 @@
 
 ### SocketLib
 
-SocketLib allows convenient effects to be executed as if they were applied by a GM, even if a player is the one that triggers them.
+[SocketLib](https://foundryvtt.com/packages/socketlib) allows convenient effects to be executed as if they were applied by a GM, even if a player is the one that triggers them.
 
 #### Why have this dependency?
 
@@ -14,13 +14,47 @@ SocketLib only affects the above use cases. If you were using and enjoying Conve
 
 ### LibWrapper
 
-LibWrapper allows for wrapping core Foundry functions.
+[LibWrapper](https://foundryvtt.com/packages/lib-wrapper/) allows for wrapping core Foundry functions. It's used by dozens of modules, so there is a chance you already have it.
 
 #### Why have this dependency?
 
 LibWrapper provides an easy way to wrap Foundry methods while minimizing the chances of two modules conflicting with each other. While this is not _technically_ a hard dependency, you will get a popup explaining that a fallback is being used (included with this module). You should enable libWrapper to remove this popup.
 
 ## Helpful Modules
+
+None of the modules listed in this section are required for Convenient Effects to work. However, they do improve the usage of various effects immensely.
+
+### Times Up
+
+[Times Up](https://foundryvtt.com/packages/times-up) handles automatic expiration of effects that have durations. A lot of the included effects in Convenient Effects have durations set, so this will allow them to be expired at the right time.
+
+If you choose not to install this, effects will never expire and have to be removed manually.
+
+### DAE
+
+[DAE](https://foundryvtt.com/packages/dae) handles various additional expiration effects, such as after one attack or after one hit. It also adds ability to reference actor data in effect value definitions (i.e. @abilities.dex.mod), adds an extended set of custom fields like all of the traits, and the ability to update derived fields, such as abilities.dex.mod.
+
+If you don't use this module, some included effects will only partially work.
+
+### Midi-QoL
+
+[Midi-Qol](https://foundryvtt.com/packages/midi-qol) handles a vast amount of automation for various active effects. Specifically, it allows for granting auto advantage/disadvantage to effects as well as displaying prompts for optional uses of effects (like using your bardic inspiration on a saving throw).
+
+Midi-QoL has also explicitly integrated with Convenient Effects to allow users to auto apply the active effects from Convenient Effects when appropriate. See [Integrating with Midi-QoL](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#integrating-with-midi-qol) for more information.
+
+### Active Token Lighting
+
+[Active Token Lighting](https://foundryvtt.com/packages/ATL) (or ATL) allows active effects to also manipulate dim/bright vision for a token and dim/bright light emitted by a token. Certain effects (like Torch) will use ATL to change the vision or lighting on whoever it affects. 
+
+Note that the integration of this module must be opted into via the settings as described [here](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#integrate-with-atl).
+
+### Token Magic FX
+
+[Token Magic FX](https://foundryvtt.com/packages/tokenmagic) allows for active effects to add visual FX to tokens via active effects. For example, the Blur spell can actually make the token look blurred.
+
+This requires enabling [DAE](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#dae) as it uses the `macro.tokenMagic` active effect added by it.
+
+Note that the integration of this module must be opted into via the settings as described [here](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#integrate-with-token-magic).
 
 ## Basic Usage
 
