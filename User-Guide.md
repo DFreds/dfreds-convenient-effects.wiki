@@ -58,11 +58,25 @@ Note that the integration of this module must be opted into via the settings as 
 
 ## Basic Usage
 
+Convenient Effects adds two new buttons to the token controls.
+
+When the Add Convenient Effects button is pressed, the Convenient Effects app will open showing multiple collapsed folders. You can expand or collapse any folder and hover over an effect for a brief description of what it does. To apply an effect, select any number of tokens on the canvas and then select the effect you want from the list. This will toggle it on or off for all selected tokens.
+
+TODO image
+
+When the Remove Convenient Effects button is pressed, a dialog will display showing all active convenient effects for the selected tokens. You can easily choose which effects you want to remove and confirm it by clicking Remove.
+
+TODO image
+
+## Adding and Removing Favorites
+
+Throughout your game, you're likely going to have effects that get applied more often than others. Convenient Effects provides a way to add or remove any effect from the Favorites folder. To do so, simply right click the effect and click Add/Remove Favorite. Adding an effect as a favorite will remove it from its current folder and add it to the Favorites folder at the top. Conversely, removing an effect as a favorite will remove it from the Favorites folder and add it back to its original folder.
+
 ## Adding and Removing Status Effects
 
 This module allows any of the defined effects (custom or included) to be added as status effects on the token. To do so, first enable the [Modify Status Effects](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Modify-Status-Effects) so that the setting is set to either Replace or Add.
 
-Once enabled, simply right click on any effect in the Convenient Effects application and select Toggle Status Effect to add or remove the effect from the list. This will apply or remove an icon next to the effect to indicate the state of the status effect. Once you are finished, everyone connected to the game should reload the Foundry application to see the changes.
+Once enabled, right click on any effect in the Convenient Effects application and select Toggle Status Effect to add or remove the effect from the list. This will apply or remove an icon next to the effect to indicate the state of the status effect. Once you are finished, everyone connected to the game should reload the Foundry application to see the changes.
 
 Note: Convenient Effects ships with all the standard [conditions](https://roll20.net/compendium/dnd5e/Conditions#content) automatically set to be status effects. Any or all of these can be removed or disabled. If you ever want to set the status effects back to the defaults, click the "Reset Status Effects to Defaults" button located at the top of the app. 
 
@@ -70,9 +84,47 @@ Note: Convenient Effects ships with all the standard [conditions](https://roll20
 
 ## Creating Custom Effects
 
+TODO
+
 ## Using Macros
 
+Convenient Effects ships with a small compendium of macros. The intention is to read and understand these so that you can create your own.
+
+The first macro, "Example for Toggling Convenient Effect for Selected Tokens", has the following code contained within it:
+
+```js
+// Replace first argument with any available effect from the list
+game.dfreds.effectInterface.toggleEffect('Bane');
+```
+
+This will toggle the effect Bane for any selected tokens. You can switch 'Bane' to any effect name listed in the Convenient Effects application.
+
+The second macro, "Example for Toggling Effects on Specific Actors", is a little more complicated. It has this code:
+
+```js
+let fromActorId = game.actors.get('some actor id').uuid; // get UUID based on some actor ID (replace it)
+let fromTokenId = canvas.tokens.get('some token id').actor.uuid; // get UUID based on some token ID (replace it)
+let fromActorName = game.actors.find(actor => actor.data.name == 'Merric (Halfling Barbarian)')?.uuid; // get UUID based on first actor name that matches
+game.dfreds.effectInterface.toggleEffect('Aid', fromActorId, fromTokenId, fromActorName);
+
+
+let actorUuids = canvas.tokens.controlled.map(token => token.actor.uuid); // get multiple uuids from controlled tokens
+game.dfreds.effectInterface.toggleEffect('Bane', ...actorUuids);
+```
+
+Essentially, providing a UUID (unique identifier) to the `toggleEffect` method will apply it only to actors that match that UUID. The macro shows several ways to get that information.
+
+For advanced users, additional methods are defined and documented [here](https://github.com/DFreds/dfreds-convenient-effects/blob/main/scripts/effect-interface.js).
+
 ## Integrating with Midi-QoL
+
+Midi-QoL has graciously added support for auto applying Convenient Effects. For instance, if a player decides to cast Blur on themselves, the Blur effect will automatically be applied to their character. If a barbarian wants to Rage, then Midi will auto apply the Rage condition which will expire after 1 minute. 
+
+Midi does this by checking the name of the feature that was used and checking to see if there is a matching Convenient Effect. If there is, it applies it to the targeted token or to the user if it has a range of "Self".
+
+To enable this behavior, you need to enable the "Auto apply item effects to targets" and the "Apply Convenient Effects" settings located in the Midi workflow configuration settings.
+
+TODO image
 
 ## Module Configuration
 
