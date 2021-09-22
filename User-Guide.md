@@ -40,7 +40,11 @@ Note: Convenient Effects ships with all the standard [conditions](https://roll20
 
 **Conflict**: You should not use this and Combat Utility Belt's "Enhanced Conditions" at the same time, as multiple modules replacing/adding to the available status effects can cause conflicts.
 
-# Creating Custom Effects
+# Custom Effects
+
+Convenient Effects allows you to create your own custom effects using the standard active effect sheet.
+
+## Creating Custom Effects
 
 Custom effects can be created by either pressing the "Create Effect" button or by right clicking and existing effect and clicking "Duplicate as Custom".
 
@@ -51,6 +55,16 @@ If you choose to create a new effect, you're presented with the active effect co
 <img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/active-effect-sheet.png" alt="Active Effect Sheet" width="800"/>
 
 Note that an additional field is added for custom effects with the label "Effect Description". This is the text that will be shown when hovering over the effect in the app.
+
+## Importing/Exporting Custom Effects
+
+Any created custom effects can be imported from a JSON file or exported to a JSON file. This is helpful when you want to transfer custom effects between worlds.
+
+<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/import-export-custom-effects.png" alt="Import/Export Custom Effects" width="800"/>
+
+To export the effects, click the "Export custom effects" button after expanding the Custom effects folder. This will open a native file handler which allows you to rename the file. Please do not change the file extension from `.json`.
+
+To import custom effects, click the "Import custom effects" button after expanding the Custom effects folder. This will open a dialog allowing you to choose the file to import. You should navigate to and select the `.json` file that was exported in order to import it. **NOTE**: This will **overwrite** any custom effects you currently have in the world.
 
 # Using Macros
 
