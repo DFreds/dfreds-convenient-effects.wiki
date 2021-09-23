@@ -68,6 +68,14 @@ To import custom effects, click the "Import custom effects" button after expandi
 
 # Using Macros
 
+Any effects included or created can be toggled, added, or removed using macros.
+
+## Drag/Drop Macro Creation
+
+To create a macro, click and drag a Convenient Effect from the app to the hotbar. This will create a new macro that will toggle the effect on or off for any selected tokens.
+
+## Customizing Macros
+
 Convenient Effects ships with a small compendium of macros. The intention is to read and understand these so that you can create your own.
 
 The first macro, "Example for Toggling Convenient Effect for Selected Tokens", has the following code contained within it:
