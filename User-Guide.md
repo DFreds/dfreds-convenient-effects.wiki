@@ -93,11 +93,11 @@ The second macro, "Example for Toggling Effects on Specific Actors", is a little
 let fromActorId = game.actors.get('some actor id').uuid; // get UUID based on some actor ID (replace it)
 let fromTokenId = canvas.tokens.get('some token id').actor.uuid; // get UUID based on some token ID (replace it)
 let fromActorName = game.actors.find(actor => actor.data.name == 'Merric (Halfling Barbarian)')?.uuid; // get UUID based on first actor name that matches
-game.dfreds.effectInterface.toggleEffect('Aid', fromActorId, fromTokenId, fromActorName);
+game.dfreds.effectInterface.toggleEffect('Aid', { uuids: [fromActorId, fromTokenId, fromActorName] });
 
 
 let actorUuids = canvas.tokens.controlled.map(token => token.actor.uuid); // get multiple uuids from controlled tokens
-game.dfreds.effectInterface.toggleEffect('Bane', ...actorUuids);
+game.dfreds.effectInterface.toggleEffect('Bane', { uuids: actorUuids });
 ```
 
 Essentially, providing a UUID (unique identifier) to the `toggleEffect` method will apply it only to actors that match that UUID. The macro shows several ways to get that information.
