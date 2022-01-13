@@ -8,6 +8,8 @@ When the Add Convenient Effects button is pressed, the Convenient Effects app wi
 
 <img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/convenient-effects-app.png" alt="Convenient Effects App" width="500"/>
 
+You can also click and drag any effect from the Convenient Effects app onto an actor sheet to apply it to that actor. This is useful for when that actor isn't currently on the canvas.
+
 ## Remove Convenient Effects
 
 When the Remove Convenient Effects button is pressed, a dialog will display showing all active convenient effects for the selected tokens. You can easily choose which effects you want to remove and confirm it by clicking Remove.
