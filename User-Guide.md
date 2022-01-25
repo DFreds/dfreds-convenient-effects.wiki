@@ -132,9 +132,11 @@ Two new control buttons are added to the token controls on the left. This settin
 
 The controls can be disabled for everyone by setting the selection to 'None'.
 
-## Integrate with ATL
+## Integrate with ATE
 
-Certain convenient effects have built-in integration with [ATL](https://foundryvtt.com/packages/ATL) to change the amount of light the token emits via an active effect. Examples include Torch, the Light cantrip, and Holy Aura. If this setting is enabled, it allows these effects to be added.
+Certain convenient effects have built-in integration with [ATE](https://foundryvtt.com/packages/ATL) to change the amount of light the token emits, the vision of a token, or the size of a token via an active effect. Examples include Torch, the Light cantrip, and Holy Aura. If this setting is enabled, it allows these effects to be added.
+
+Note that in order to use the size changes for enlarge or reduce, the appropriate setting must be enabled in ATE.
 
 ## Integrate with Token Magic
 
@@ -200,11 +202,11 @@ If you don't use this module, some included effects will only partially work.
 
 Midi-QoL has also explicitly integrated with Convenient Effects to allow users to auto apply the active effects from Convenient Effects when appropriate. See [Integrating with Midi-QoL](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#integrating-with-midi-qol) for more information.
 
-## Active Token Lighting
+## Active Token Effects
 
-[Active Token Lighting](https://foundryvtt.com/packages/ATL) (or ATL) allows active effects to also manipulate dim/bright vision for a token and dim/bright light emitted by a token. Certain effects (like Torch) will use ATL to change the vision or lighting on whoever it affects. 
+[Active Token Effects](https://foundryvtt.com/packages/ATL) (or ATE) allows active effects to also manipulate dim/bright vision for a token, dim/bright light emitted by a token, or the size of a token. Certain effects (like Torch) will use ATE to change the vision or lighting on whoever it affects. 
 
-Note that the integration of this module must be opted into via the settings as described [here](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#integrate-with-atl).
+Note that the integration of this module must be opted into via the settings as described [here](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#integrate-with-ate).
 
 ## Token Magic FX
 
