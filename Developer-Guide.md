@@ -1,8 +1,8 @@
-# API
+# Usage
 
 Convenient Effects adds some functions that developers can utilize.
 
-## Function Definitions
+## API
 
 The entirety of the API is located and documented in this file: https://github.com/DFreds/dfreds-convenient-effects/blob/main/scripts/effect-interface.js.
 
