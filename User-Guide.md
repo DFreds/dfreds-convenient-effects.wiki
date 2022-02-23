@@ -78,9 +78,9 @@ To create a macro, click and drag a Convenient Effect from the app to the hotbar
 
 ## Customizing Macros
 
-Convenient Effects ships with a small compendium of macros. The intention is to read and understand these so that you can create your own.
+Convenient Effects ships with a small compendium of macros. The intention is to read and understand these so that you can create your own. For advanced users, additional methods are defined and documented [here](https://github.com/DFreds/dfreds-convenient-effects/blob/main/scripts/effect-interface.js).
 
-The first macro, "Example for Toggling Convenient Effect for Selected Tokens", has the following code contained within it:
+### Example for Toggling Convenient Effect for Selected Tokens
 
 ```js
 // Replace first argument with any available effect from the list
@@ -89,7 +89,7 @@ game.dfreds.effectInterface.toggleEffect('Bane');
 
 This will toggle the effect Bane for any selected tokens. You can switch 'Bane' to any effect name listed in the Convenient Effects application.
 
-The second macro, "Example for Toggling Effects on Specific Actors", is a little more complicated. It has this code:
+### Example for Toggling Effects on Specific Actors
 
 ```js
 let fromActorId = game.actors.get('some actor id').uuid; // get UUID based on some actor ID (replace it)
@@ -104,7 +104,43 @@ game.dfreds.effectInterface.toggleEffect('Bane', { uuids: actorUuids });
 
 Essentially, providing a UUID (unique identifier) to the `toggleEffect` method will apply it only to actors that match that UUID. The macro shows several ways to get that information.
 
-For advanced users, additional methods are defined and documented [here](https://github.com/DFreds/dfreds-convenient-effects/blob/main/scripts/effect-interface.js).
+### Example for Adding Effect
+
+```js
+const uuid = canvas.tokens.controlled[0].actor.uuid;
+const hasEffectApplied = await game.dfreds.effectInterface.hasEffectApplied('Bane', uuid);
+
+if (!hasEffectApplied) {
+  game.dfreds.effectInterface.addEffect({ effectName: 'Bane', uuid });
+}
+```
+
+This will add the provided effect to the actors that match the UUID.
+
+### Example for Removing Effect
+
+```js
+const uuid = canvas.tokens.controlled[0].actor.uuid;
+const hasEffectApplied = await game.dfreds.effectInterface.hasEffectApplied('Bane', uuid);
+
+if (hasEffectApplied) {
+  game.dfreds.effectInterface.removeEffect({ effectName: 'Bane', uuid });
+}
+```
+
+This will remove the provided effect from the actors that match the UUID.
+
+### Example for Customizing Effect
+
+```js
+const uuid = canvas.tokens.controlled[0].actor.uuid;
+const effectData = game.dfreds.effectInterface.findEffectByName('Bane').convertToObject();
+effectData.name = 'Test';
+
+game.dfreds.effectInterface.addEffectWith({ effectData, uuid });
+```
+
+Each effect included in Convenient Effects can be customized before being added. In this example, the Bane effect is copied but renamed to 'Test'.
 
 # Integrating with Midi-QoL
 
