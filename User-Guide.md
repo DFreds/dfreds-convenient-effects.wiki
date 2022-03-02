@@ -190,6 +190,10 @@ Note that this requires a full reload of Foundry on change (done automatically).
 
 If enabled, this setting prioritizes applying convenient effects to targets before selected tokens. While not totally useful for a GM who can select any token on the canvas, this is particularly useful for players that have access to the new token controls (see [Controls Permission](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#Controls-Permission)).
 
+## Show Chat Message Effect Description
+
+This defines when the description of the effect is shown in chat. It requires that Chat Message Permission be enabled.
+
 ## Show Nested Effects
 
 If enabled, this setting will display nested effects in the application. These are otherwise hidden and accessed via the parent effect, indicated by a tree icon.
