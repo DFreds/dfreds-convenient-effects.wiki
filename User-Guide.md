@@ -26,7 +26,7 @@ Certain effects have multiple types of effects to choose from when adding or rem
 
 # Adding and Removing Favorites
 
-Throughout your game, you're likely going to have effects that get applied more often than others. Convenient Effects provides a way to add or remove any effect from the Favorites folder. To do so, you can either click and drag the effect to the Favorites folder or right click the effect and click Add/Remove Favorite from the context menu. Adding an effect as a favorite will remove it from its current folder and add it to the Favorites folder at the top. Conversely, removing an effect as a favorite will remove it from the Favorites folder and add it back to its original folder.
+Throughout your game, you're likely going to have effects that get applied more often than others. Convenient Effects provides a way to add or remove any effect from the Favorites folder. To do so, you can right click the effect and click Add/Remove Favorite from the context menu. Adding an effect as a favorite will remove it from its current folder and add it to the Favorites folder at the top. Conversely, removing an effect as a favorite will remove it from the Favorites folder and add it back to its original folder.
 
 <img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/favorite-effects.png" alt="Nested Effects Dialog" width="500"/>
 
