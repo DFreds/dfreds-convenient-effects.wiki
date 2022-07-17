@@ -162,11 +162,17 @@ Whenever a convenient effect is applied, removed, or expires from a time limit, 
 
 Chat messages can be disabled for everyone by setting the selection to 'None'.
 
-## Controls Permission
+## App Controls Permission
 
-Two new control buttons are added to the token controls on the left. This setting dictates which roles should be able to access these new controls. All roles with privilege equal to or higher than the selected role are able to view and use the controls.
+This setting dictates which roles should be able to access the token control to open the Convenient Effects app. All roles with privilege equal to or higher than the selected role are able to view and use the controls.
 
-The controls can be disabled for everyone by setting the selection to 'None'.
+This control can be disabled for everyone by setting the selection to 'None'.
+
+## Remove Controls Permission
+
+This setting dictates which roles should be able to access the token control to remove effects. All roles with privilege equal to or higher than the selected role are able to view and use the controls.
+
+This control can be disabled for everyone by setting the selection to 'None'.
 
 ## Integrate with ATE
 
