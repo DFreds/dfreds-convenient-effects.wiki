@@ -66,7 +66,9 @@ Any created custom effects can be imported from a JSON file or exported to a JSO
 
 To export the effects, click the "Export custom effects" button after expanding the Custom effects folder. This will open a native file handler which allows you to rename the file. Please do not change the file extension from `.json`.
 
-To import custom effects, click the "Import custom effects" button after expanding the Custom effects folder. This will open a dialog allowing you to choose the file to import. You should navigate to and select the `.json` file that was exported in order to import it. **NOTE**: This will **overwrite** any custom effects you currently have in the world.
+To import custom effects, click the "Import custom effects" button after expanding the Custom effects folder. This will open a dialog allowing you to choose the file to import. You should navigate to and select the `.json` file that was exported in order to import it. 
+
+**NOTE**: This will **merge** with any custom effects you currently have in the world.
 
 # Using Macros
 
