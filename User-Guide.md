@@ -174,6 +174,10 @@ This setting dictates which roles should be able to access the token control to 
 
 This control can be disabled for everyone by setting the selection to 'None'.
 
+## Allow Player Custom Effects
+
+This settings allows players to create, duplicate, edit, and delete all custom effects.
+
 ## Integrate with ATE
 
 Certain convenient effects have built-in integration with [ATE](https://foundryvtt.com/packages/ATL) to change the amount of light the token emits, the vision of a token, or the size of a token via an active effect. Examples include Torch, the Light cantrip, and Holy Aura. If this setting is enabled, it allows these effects to be added.
