@@ -70,6 +70,20 @@ To import custom effects, click the "Import custom effects" button after expandi
 
 **NOTE**: This will **merge** with any custom effects you currently have in the world.
 
+# Using Text Enrichment Links
+
+You can directly link to effects in text via the following format:
+
+@toggleEffect[Bane]{Toggle Bane on Selected Actor}
+@toggleEffect[Bardic Inspiration]
+
+If the effect within the brackets does not exist, you'll get a broken link as shown in the image.
+
+@toggleEffect[Non-existent Effect]{Toggle effect that doesn't exist}
+@toggleEffect[Non-existent Effect]
+
+<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/text-enrichment.png" alt="Text Enrichment" width="800"/>
+
 # Using Macros
 
 Any effects included or created can be toggled, added, or removed using macros.
