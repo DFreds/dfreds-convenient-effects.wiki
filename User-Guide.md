@@ -22,7 +22,7 @@ Certain effects have multiple types of effects to choose from when adding or rem
 
 <img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/nested-effects.png" alt="Nested Effects Dialog" width="800"/>
 
-**Note**: Nested effects are hidden by default. They can be shown as normal in the Convenient Effects app by setting the Show Nested Effects as described [here](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#show-nested-effects).
+**Note**: Built-in nested effects are hidden by default. They can be shown as normal in the Convenient Effects app by setting the Show Nested Effects as described [here](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#show-nested-effects).
 
 # Adding and Removing Favorites
 
@@ -57,6 +57,8 @@ If you choose to create a new effect, you're presented with the active effect co
 <img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/active-effect-sheet.png" alt="Active Effect Sheet" width="800"/>
 
 Note that an additional field is added for custom effects with the label "Effect Description". This is the text that will be shown when hovering over the effect in the app.
+
+From here, you can also turn your custom effect into a nested effect using the Nested Effects section.
 
 ## Importing/Exporting Custom Effects
 
