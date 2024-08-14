@@ -14,7 +14,7 @@ You can also click and drag any effect from the Convenient Effects app onto an a
 
 Certain effects have multiple types of effects to choose from when adding or removing them. For instance, Enhance Ability has six different effects to choose from. These nested effects are indicated by a multiple trees icon in the app. When chosen, a dialog is displayed allowing you to choose which of the nested effects to apply.
 
-<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/nested-effects.png" alt="Nested Effects Dialog" width="800"/>
+<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/nested-effects.png" alt="Nested Effects Dialog" width="500"/>
 
 **Note**: Built-in nested effects are hidden by default. They can be shown as normal in the Convenient Effects app by toggling the Show Nested Effects icon in the app as indicated by the tree.
 
@@ -36,17 +36,17 @@ New effects can be created by either pressing the "Create Effect" button or by r
 
 If you choose to create a new effect, you're presented with the active effect config sheet with all the default values. If you choose to duplicate an effect, all values will be filled in with the duplicated effects values.
 
-<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/active-effect-sheet.png" alt="Active Effect Sheet" width="800"/>
+<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/active-effect-sheet.png" alt="Active Effect Sheet" width="500"/>
 
 From here, you can also turn open the Convenient Config to modify additional Convenient Effect configuration options.
 
-<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/convenient-config.png" alt="Convenient Config" width="800"/>
+<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/convenient-config.png" alt="Convenient Config" width="500"/>
 
 ## Importing/Exporting Custom Effects
 
 Any effect folders can be imported from a JSON file or exported to a JSON file. This is helpful when you want to transfer effects between worlds.
 
-<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/import-export-effects.png" alt="Import/Export Effects" width="800"/>
+<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/import-export-effects.png" alt="Import/Export Effects" width="500"/>
 
 To export the effects, right-click a folder and click the "Export Data" menu item. This will open a native file handler which allows you to rename the file. Please do not change the file extension from `.json`.
 
@@ -58,7 +58,7 @@ To import custom effects, right-click a folder and click the "Import Data" menu 
 
 In the case that a system has pre-defined effects, the "View Backups" button can be clicked to view any of the initial effects.
 
-<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/backup-effects.png" alt="Backup Effects" width="800"/>
+<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/backup-effects.png" alt="Backup Effects" width="500"/>
 
 You can restore a single effect by clicking and dragging it to the desired folder in the regular app.
 
@@ -160,12 +160,8 @@ Midi-QoL has also explicitly integrated with Convenient Effects to allow users t
 
 [Active Token Effects](https://foundryvtt.com/packages/ATL) (or ATE) allows active effects to also manipulate dim/bright vision for a token, dim/bright light emitted by a token, or the size of a token. Certain effects (like Torch) will use ATE to change the vision or lighting on whoever it affects. 
 
-Note that the integration of this module must be opted into via the settings as described [here](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#integrate-with-ate).
-
 ## Token Magic FX
 
 [Token Magic FX](https://foundryvtt.com/packages/tokenmagic) allows for active effects to add visual FX to tokens via active effects. For example, the Blur spell can actually make the token look blurred.
 
 This requires enabling [DAE](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#dae) as it uses the `macro.tokenMagic` active effect added by it.
-
-Note that the integration of this module must be opted into via the settings as described [here](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide#integrate-with-token-magic).
