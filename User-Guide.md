@@ -10,8 +10,6 @@ When the Convenient Effects button is pressed, the Convenient Effects app will o
 
 You can also click and drag any effect from the Convenient Effects app onto an actor sheet to apply it to that actor. This is useful for when that actor isn't currently on the canvas.
 
-<img src="https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/wiki/remove-effects.png" alt="Remove Effects Dialog" width="500"/>
-
 ## Nested Convenient Effects
 
 Certain effects have multiple types of effects to choose from when adding or removing them. For instance, Enhance Ability has six different effects to choose from. These nested effects are indicated by a multiple trees icon in the app. When chosen, a dialog is displayed allowing you to choose which of the nested effects to apply.
