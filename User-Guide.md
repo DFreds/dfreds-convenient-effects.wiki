@@ -92,12 +92,6 @@ To enable this behavior, you need to enable the "Auto apply item effects to targ
 
 ![Settings](https://github.com/DFreds/dfreds-convenient-effects/blob/main/docs/settings.png)
 
-## Chat Message Permission
-
-Whenever a convenient effect is applied, removed, or expires from a time limit, you have the option to print out the information in chat. This setting dictates who the chat message is sent to by their role. All roles with privilege equal to or higher than the selected role are sent the message.
-
-Chat messages can be disabled for everyone by setting the selection to 'None'.
-
 ## App Controls Permission
 
 This setting dictates which roles should be able to access the token control to open the Convenient Effects app. All roles with privilege equal to or higher than the selected role are able to view and use the Convenient Effects app.
