@@ -78,6 +78,59 @@ To create a macro, click and drag a Convenient Effect from the app to the hotbar
 
 Convenient Effects includes an API for usage in macros or by other developers. See the [Developer Guide](https://github.com/DFreds/dfreds-convenient-effects/wiki/Developer-Guide) for more information.
 
+### Example for Toggling Effects on Specific Actors
+
+```js
+let fromActorId = game.actors.get('some actor id').uuid; // get UUID based on some actor ID (replace it)
+let fromTokenId = canvas.tokens.get('some token id').actor.uuid; // get UUID based on some token ID (replace it)
+let fromActorName = game.actors.find(actor => actor.data.name == 'Merric (Halfling Barbarian)')?.uuid; // get UUID based on first actor name that matches
+game.dfreds.effectInterface.toggleEffect({ effectName: 'Bane', uuids: [fromActorId, fromTokenId, fromActorName] });
+
+
+let actorUuids = canvas.tokens.controlled.map(token => token.actor.uuid); // get multiple uuids from controlled tokens
+game.dfreds.effectInterface.toggleEffect({ effectName: 'Bane', uuids: actorUuids });
+```
+
+Essentially, providing a UUID (unique identifier) to the `toggleEffect` method will apply it only to actors that match that UUID. The macro shows several ways to get that information.
+
+### Example for Adding Effect
+
+```js
+const uuid = canvas.tokens.controlled[0].actor.uuid;
+const hasEffectApplied = await game.dfreds.effectInterface.hasEffectApplied({ effectName: 'Bane', uuid }); // NOTE that `uuid` is the same as `uuid: uuid`
+
+if (!hasEffectApplied) {
+  game.dfreds.effectInterface.addEffect({ effectName: 'Bane', uuid });
+}
+```
+
+This will add the provided effect to the actors that match the UUID.
+
+### Example for Removing Effect
+
+```js
+const uuid = canvas.tokens.controlled[0].actor.uuid;
+const hasEffectApplied = await game.dfreds.effectInterface.hasEffectApplied({ effectName: 'Bane', uuid });
+
+if (hasEffectApplied) {
+  game.dfreds.effectInterface.removeEffect({ effectName: 'Bane', uuid });
+}
+```
+
+This will remove the provided effect from the actors that match the UUID.
+
+### Example for Customizing Effect
+
+```js
+const uuid = canvas.tokens.controlled[0].actor.uuid;
+const effectData = game.dfreds.effectInterface.findEffect({ effectName: 'Bane' }).toObject();
+effectData.name = 'Test';
+
+game.dfreds.effectInterface.addEffect({ effectData, uuid });
+```
+
+Each effect included in Convenient Effects can be customized before being added. In this example, the Bane effect is copied but renamed to 'Test'.
+
 # Integrating with Midi-QoL
 
 Midi-QoL has graciously added support for auto applying Convenient Effects. For instance, if a player decides to cast Blur on themselves, the Blur effect will automatically be applied to their character. If a barbarian wants to Rage, then Midi will auto apply the Rage condition. 
