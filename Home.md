@@ -1,3 +1,1 @@
-### [User Guide](https://github.com/DFreds/dfreds-convenient-effects/wiki/User-Guide)
-
-### [Developer Guide](https://github.com/DFreds/dfreds-convenient-effects/wiki/Developer-Guide)
+All documentation has moved [here](https://www.dfreds-modules.com/free-modules/convenient-effects/).
